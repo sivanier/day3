@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Arrow Function Greeting</title>
+</head>
+<body>
+  <h2>Greeting using Arrow Function</h2>
+
+  <p>Enter your name:</p>
+  <input type="text" id="nameInput" placeholder="Enter your name">
+  <button onclick="showGreeting()">Greet</button>
+
+  <p id="result"></p>
+
+  <script>
+    const greet = name => `Hello, ${name}`;
+
+    function showGreeting() {
+      const name = document.getElementById("nameInput").value.trim();
+      
+      if (name === "") {
+        document.getElementById("result").textContent = "Please enter a name.";
+      } else {
+        document.getElementById("result").textContent = greet(name);
+      }
+    }
+  </script>
+</body>
+</html>
+
+

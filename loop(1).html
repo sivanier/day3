@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Print Numbers 1 to 10</title>
+</head>
+<body>
+  <h1>Numbers from 1 to 10</h1>
+  <div id="numbers"></div>
+
+  <script>
+    const container = document.getElementById('numbers');
+    for (let i = 1; i <= 10; i++) {
+      const numberElement = document.createElement('p');
+      numberElement.textContent = i;
+      container.appendChild(numberElement);
+    }
+  </script>
+</body>
+</html>
+
